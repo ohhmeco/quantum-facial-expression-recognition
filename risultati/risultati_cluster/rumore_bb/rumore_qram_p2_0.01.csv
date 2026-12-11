@@ -1,0 +1,4 @@
+loader,region,data_qubits,p1,p2,runs,n_test,n_pairs,SingleFace_rumore,WholeSet_rumore,qubits,depth_media,cx_medi,secondi
+grover-rudolph (senza QRAM),face,1,0.0001,0.01,5,10,10,0.97,0.98,4,30.0,19.0,17.3
+qram-qrom-b6,face,1,0.0001,0.01,5,10,10,0.968,0.98,10,220.7,138.8,173.5
+qram-bb-b6,face,1,0.0001,0.01,5,10,10,0.5,0.5,20,1035.7,936.2,2829.9

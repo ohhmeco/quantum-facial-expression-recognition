@@ -1,0 +1,32 @@
+# tesi: una riga = un task dell'array
+python confronta_mengoni.py --runs 10 --encoders qram-ideal,qram-b4,qram-b6,qram-b8 --sampler exact --output-dir risultati_cluster/mengoni_qram
+python confronta_mengoni.py --runs 5 --encoders grover-rudolph --vertex-counts 4,6,8,10 --output-dir risultati_cluster/mengoni_gr
+# griglia estesa: senza QRAM
+python M_tesi.py --region face --topology all --nqubits 1-8 --feature-selector variance --preprocess none,center --encoders qram-ideal,qram-b4,qram-b6,qram-b8 --sampler exact --runs 20 --output-dir risultati_cluster/grid_variance_face
+python M_tesi.py --region mouth --topology all --nqubits 1-8 --feature-selector variance --preprocess none,center --encoders qram-ideal,qram-b4,qram-b6,qram-b8 --sampler exact --runs 20 --output-dir risultati_cluster/grid_variance_mouth
+python M_tesi.py --region half-mouth --topology all --nqubits 1-8 --feature-selector variance --preprocess none,center --encoders qram-ideal,qram-b4,qram-b6,qram-b8 --sampler exact --runs 20 --output-dir risultati_cluster/grid_variance_half-mouth
+python M_tesi.py --region face --topology all --nqubits 1-8 --feature-selector fisher --preprocess none,center --encoders qram-ideal,qram-b4,qram-b6,qram-b8 --sampler exact --runs 20 --output-dir risultati_cluster/grid_fisher_face
+python M_tesi.py --region mouth --topology all --nqubits 1-8 --feature-selector fisher --preprocess none,center --encoders qram-ideal,qram-b4,qram-b6,qram-b8 --sampler exact --runs 20 --output-dir risultati_cluster/grid_fisher_mouth
+python M_tesi.py --region half-mouth --topology all --nqubits 1-8 --feature-selector fisher --preprocess none,center --encoders qram-ideal,qram-b4,qram-b6,qram-b8 --sampler exact --runs 20 --output-dir risultati_cluster/grid_fisher_half-mouth
+python M_tesi.py --region all --topology meshed --nqubits 1-8 --feature-selector presence-variance --preprocess none,center --encoders qram-ideal,qram-b4,qram-b6,qram-b8 --sampler exact --runs 20 --output-dir risultati_cluster/grid_presence
+python M_tesi.py --region face --topology meshed --nqubits 1-8 --feature-selector presence-variance --exclude-perimeter hull-vertices --preprocess none,center --encoders qram-ideal,qram-b6 --sampler exact --runs 20 --output-dir risultati_cluster/face_perimeter
+python M_tesi.py --region face --topology all --nqubits 1-8 --feature-selector fisher --scale interocular --preprocess center,standardize --encoders qram-ideal --sampler exact --runs 20 --output-dir risultati_cluster/face_scala_standardize
+# circuiti veri senza QRAM (Aer)
+python M_tesi.py --region all --topology complete --nqubits 1-4 --feature-selector fisher --preprocess none,center --encoders grover-rudolph,paper-shende --runs 10 --output-dir risultati_cluster/gr_shende
+# circuiti QRAM espliciti (query come circuito), pochi qubit
+python M_tesi.py --region face --topology complete --nqubits 1-2 --feature-selector fisher --preprocess center --encoders qram-qrom-b6 --runs 10 --output-dir risultati_cluster/qrom_explicit
+python M_tesi.py --region face --topology complete --nqubits 1-2 --feature-selector fisher --preprocess center --encoders qram-bb-b4 --runs 5 --output-dir risultati_cluster/bb_explicit
+# studio degli shot (figure_tesi.py shots; 1024 shot = griglia mouth)
+python M_tesi.py --region mouth --topology complete --nqubits 3 --preprocess none,center --encoders qram-ideal --sampler exact --superposition off --shots 10000 --runs 20 --output-dir risultati_cluster/shots_1e4
+python M_tesi.py --region mouth --topology complete --nqubits 3 --preprocess none,center --encoders qram-ideal --sampler exact --superposition off --shots 1000000 --runs 20 --output-dir risultati_cluster/shots_1e6
+python M_tesi.py --region mouth --topology complete --nqubits 3 --preprocess none,center --encoders qram-ideal --sampler exact --superposition off --shots 100000000 --runs 20 --output-dir risultati_cluster/shots_1e8
+# risorse
+python qram_risorse.py --max-n 7 --bits 6 --output-dir risultati_cluster/risorse
+python qram_risorse.py --max-n 4 --bits 6 --loaders grover-rudolph-mcry --model-n 0 --output-dir risultati_cluster/risorse_gr_mcry
+# rumore: senza QRAM (GR) vs QRAM QROM
+python simula_rumore_qram.py --loaders gr,qrom --p2 1e-3 --runs 10 --output-dir risultati_cluster/rumore
+python simula_rumore_qram.py --loaders gr,qrom --p2 5e-3 --runs 10 --output-dir risultati_cluster/rumore
+python simula_rumore_qram.py --loaders gr,qrom --p2 1e-2 --runs 10 --output-dir risultati_cluster/rumore
+python simula_rumore_qram.py --loaders gr,qrom,bb --p2 1e-3 --runs 5 --n-test 10 --n-pairs 10 --output-dir risultati_cluster/rumore_bb
+python simula_rumore_qram.py --loaders gr,qrom,bb --p2 1e-2 --runs 5 --n-test 10 --n-pairs 10 --output-dir risultati_cluster/rumore_bb
+python simula_rumore_ibm.py 20

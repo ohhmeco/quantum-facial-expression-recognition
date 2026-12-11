@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+opencv-python
+dlib
+qiskit
+qiskit-aer
+scikit-learn
+# mediapipe is optional and needed only with --landmark-backend mediapipe
+# opzionali: qiskit-ibm-runtime (simula_rumore_ibm.py), sentence-transformers (testo sbert)

@@ -1,0 +1,17 @@
+experiment,backend,class_mode,scale,selector,min_presence,exclude_perimeter,region,topology,nqubits,features,n_vertices,encoder,protocol,runs_or_subsets,qasm_accuracy__none,ideal_quantum_accuracy__none,normalized_accuracy__none,raw_selected_accuracy__none,qasm_accuracy__center,ideal_quantum_accuracy__center,normalized_accuracy__center,raw_selected_accuracy__center,delta_qasm_accuracy__center_vs_mengoni,delta_ideal_quantum_accuracy__center_vs_mengoni,delta_normalized_accuracy__center_vs_mengoni,delta_raw_selected_accuracy__center_vs_mengoni
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,complete,3,6,4,grover-rudolph,SingleFace,30,0.507467,0.840267,0.840267,0.865467,0.8348,0.84,0.84,0.865467,0.327333,-0.000267,-0.000267,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,complete,3,6,4,grover-rudolph,WholeSet,30,0.503333,0.903333,0.903333,0.906667,0.87,0.87,0.87,0.906667,0.366667,-0.033333,-0.033333,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,meshed,3,6,4,grover-rudolph,SingleFace,29,0.560828,0.807724,0.807724,0.850345,0.841241,0.845241,0.845241,0.850345,0.280413,0.037517,0.037517,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,meshed,3,6,4,grover-rudolph,WholeSet,29,0.631034,0.889655,0.889655,0.917241,0.87931,0.87931,0.87931,0.917241,0.248276,-0.010345,-0.010345,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,complete,4,15,6,grover-rudolph,SingleFace,20,0.5002,0.8472,0.8472,0.852,0.7872,0.7872,0.7872,0.852,0.287,-0.06,-0.06,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,complete,4,15,6,grover-rudolph,WholeSet,20,0.575,0.915,0.915,0.905,0.81,0.81,0.81,0.905,0.235,-0.105,-0.105,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,meshed,4,15,6,grover-rudolph,SingleFace,20,0.7212,0.795,0.795,0.8482,0.8562,0.857,0.857,0.8482,0.135,0.062,0.062,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,meshed,4,15,6,grover-rudolph,WholeSet,20,0.82,0.865,0.865,0.9,0.895,0.895,0.895,0.9,0.075,0.03,0.03,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,complete,5,28,8,grover-rudolph,SingleFace,20,0.5096,0.848,0.848,0.8456,0.78,0.7786,0.7786,0.8456,0.2704,-0.0694,-0.0694,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,complete,5,28,8,grover-rudolph,WholeSet,20,0.555,0.91,0.91,0.92,0.805,0.805,0.805,0.92,0.25,-0.105,-0.105,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,meshed,5,28,8,grover-rudolph,SingleFace,20,0.671,0.7648,0.7648,0.8262,0.8332,0.8338,0.8338,0.8262,0.1622,0.069,0.069,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,meshed,5,28,8,grover-rudolph,WholeSet,20,0.76,0.815,0.815,0.9,0.87,0.875,0.875,0.9,0.11,0.06,0.06,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,complete,6,45,10,grover-rudolph,SingleFace,20,0.513,0.858,0.858,0.8546,0.7782,0.7788,0.7788,0.8546,0.2652,-0.0792,-0.0792,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,complete,6,45,10,grover-rudolph,WholeSet,20,0.6,0.905,0.905,0.945,0.8,0.8,0.8,0.945,0.2,-0.105,-0.105,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,meshed,6,45,10,grover-rudolph,SingleFace,20,0.6744,0.7444,0.7444,0.8084,0.8214,0.823,0.823,0.8084,0.147,0.0786,0.0786,0.0
+mengoni-like,dlib,happy-sad-only,none,,,,mouth,meshed,6,45,10,grover-rudolph,WholeSet,20,0.745,0.79,0.79,0.885,0.835,0.83,0.83,0.885,0.09,0.04,0.04,0.0

@@ -1,0 +1,5 @@
+loader,data_qubits,angle_bits,qubits,depth,cx,size,kind,compile_s
+grover-rudolph-mcry,1,,4,29,19,38,compilato,8.84
+grover-rudolph-mcry,2,,5,356,237,476,compilato,0.07
+grover-rudolph-mcry,3,,6,3413,2205,4387,compilato,0.1
+grover-rudolph-mcry,4,,7,17848,11541,22966,compilato,0.47

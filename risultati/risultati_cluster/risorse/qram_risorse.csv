@@ -1,0 +1,39 @@
+loader,data_qubits,angle_bits,qubits,depth,cx,size,kind,compile_s
+grover-rudolph,1,,4,29,19,38,compilato,8.84
+paper-shende,1,,4,29,19,38,compilato,0.01
+qram-qrom,1,6,10,209,133,306,compilato,0.01
+qram-bb,1,6,20,957,797,1587,compilato,0.02
+grover-rudolph,2,,5,165,115,230,compilato,0.02
+paper-shende,2,,5,165,115,230,compilato,0.01
+qram-qrom,2,6,11,798,481,1089,compilato,0.02
+qram-bb,2,6,33,3047,3597,7271,compilato,0.07
+grover-rudolph,3,,6,424,295,586,compilato,0.02
+paper-shende,3,,6,430,295,586,compilato,0.02
+qram-qrom,3,6,12,2202,1273,2847,compilato,0.05
+qram-bb,3,6,58,6205,9805,19907,compilato,0.2
+grover-rudolph,4,,7,971,667,1322,compilato,0.03
+paper-shende,4,,7,977,667,1322,compilato,0.03
+qram-qrom,4,6,13,5530,3137,6939,compilato,0.13
+qram-bb,4,6,107,9851,22253,45361,compilato,0.45
+grover-rudolph,5,,8,2094,1423,2818,compilato,0.06
+paper-shende,5,,8,2100,1423,2818,compilato,0.06
+qram-qrom,5,6,14,12254,6937,15254,compilato,0.33
+qram-bb,5,6,204,14067,47481,97007,compilato,0.97
+grover-rudolph,6,,9,4369,2947,5834,compilato,0.11
+paper-shende,6,,9,4375,2947,5834,compilato,0.11
+qram-qrom,6,6,15,24942,14209,31188,compilato,0.89
+qram-bb,6,6,397,19351,99189,202995,compilato,2.16
+grover-rudolph,7,,10,8948,6007,11890,compilato,0.2
+paper-shende,7,,10,8954,6007,11890,compilato,0.21
+qram-qrom,7,6,16,53214,30469,66612,compilato,2.53
+qram-bb,7,6,782,25237,203209,416361,compilato,4.59
+qram-bb-modello,1,6,10,8,,,modello analitico (una preparazione),0
+qram-bb-modello,2,6,12,20,,,modello analitico (una preparazione),0
+qram-bb-modello,3,6,15,36,,,modello analitico (una preparazione),0
+qram-bb-modello,4,6,20,56,,,modello analitico (una preparazione),0
+qram-bb-modello,5,6,29,80,,,modello analitico (una preparazione),0
+qram-bb-modello,6,6,46,108,,,modello analitico (una preparazione),0
+qram-bb-modello,7,6,79,140,,,modello analitico (una preparazione),0
+qram-bb-modello,8,6,144,176,,,modello analitico (una preparazione),0
+qram-bb-modello,9,6,273,216,,,modello analitico (una preparazione),0
+qram-bb-modello,10,6,530,260,,,modello analitico (una preparazione),0

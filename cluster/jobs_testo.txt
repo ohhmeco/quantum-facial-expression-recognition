@@ -1,0 +1,7 @@
+# esperimento extra (separato dalla tesi): SST-2
+python M_qnlp.py --text-features bert --bert-model ${BERT_MODEL:-data/bert-base-uncased} --preprocess none,center --nqubits 1-8 --protocols pairs,all-train --n-test 100 --runs 20 --output-dir risultati_cluster/sst2_bert
+python M_qnlp.py --text-features bert --bert-model ${BERT_MODEL:-data/bert-base-uncased} --bert-pooling cls --nqubits 1-8 --n-test 100 --runs 20 --output-dir risultati_cluster/sst2_bert_cls
+python M_qnlp.py --text-features bert --bert-model ${BERT_MODEL:-data/bert-base-uncased} --n-pairs 25 --nqubits 1-8 --n-test 100 --runs 20 --output-dir risultati_cluster/sst2_bert_25coppie
+python M_qnlp.py --text-features bert --bert-model ${BERT_MODEL:-data/bert-base-uncased} --encoders grover-rudolph --sampler aer --nqubits 1-3 --n-test 50 --runs 10 --output-dir risultati_cluster/sst2_bert_gr
+python M_qnlp.py --text-features glove --embeddings-file data/embeddings/glove-wiki-gigaword-300.gz --preprocess none,center --nqubits 1-8 --protocols pairs,all-train --n-test 100 --runs 20 --output-dir risultati_cluster/sst2_glove
+python M_qnlp.py --text-features lsa,tfidf --feature-selector fisher,variance --preprocess none,center --nqubits 1-8 --protocols pairs,all-train --n-test 100 --runs 20 --output-dir risultati_cluster/sst2_lsa_tfidf

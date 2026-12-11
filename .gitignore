@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# dati e modelli da scaricare a parte (vedi README)
+ckextended.csv
+shape_predictor_68_face_landmarks.dat
+face_landmarker_v2_with_blendshapes.task
+data/bert-base-uncased/
+data/glove*/
+data/*.npy
+data/embeddings/
+
+# output locali
+/logs/
+/figure/
+/risultati_ibm/
+/risultati_*/
+*.log
+stateprep_benchmarks.csv
+
+# LaTeX
+*.aux
+*.out
+*.toc

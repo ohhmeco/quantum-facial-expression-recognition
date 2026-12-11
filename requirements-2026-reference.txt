@@ -1,0 +1,8 @@
+# Reproducible reference environment.
+# Aer 0.18.2 requires Python >= 3.11.
+numpy
+pandas
+scipy
+scikit-learn
+qiskit==2.6.1
+qiskit-aer==0.18.2

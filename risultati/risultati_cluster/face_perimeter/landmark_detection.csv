@@ -1,0 +1,9 @@
+backend,label,emotion,valid,total_rows,valid_rows
+dlib,0,Angry,45,920,920
+dlib,1,Disgust,59,920,920
+dlib,2,Fear,25,920,920
+dlib,3,Happy,69,920,920
+dlib,4,Sad,28,920,920
+dlib,5,Surprise,83,920,920
+dlib,6,Neutral,593,920,920
+dlib,7,Contempt,18,920,920
