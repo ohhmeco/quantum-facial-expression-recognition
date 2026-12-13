@@ -28,6 +28,16 @@ bash cluster/lancia_tutto.sh
 
 The results (CSV files and figures) are in `risultati/`.
 
+## One data qubit only
+
+To run only the best configuration (face, complete graph, Fisher selection, centred encoding, 1 data qubit) with the real Grover–Rudolph circuit simulated in Qiskit Aer:
+
+```bash
+python3 M_tesi.py --region face --topology complete --nqubits 1 --feature-selector fisher --preprocess center --encoders grover-rudolph --runs 20 --output-dir risultati_1qubit
+```
+
+The accuracies are written in `risultati_1qubit/summary.csv`.
+
 ## Main result
 
 Face, complete graph, Fisher selection, centred encoding, 20 runs, 1024 shots:
